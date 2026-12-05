@@ -3,9 +3,145 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Contact Me</title>
+    <link href="css/grid.css" rel="stylesheet">
+    <link href="css/main.css" rel="stylesheet">
 </head>
+
 <body>
+
+
+    <!-- HEADER -->
+    <header>
+        <div class="grid-con">
+    <!-- NAVIGATION -->
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <main>
+    <!-- CONTACT HERO -->
+    <section id="contact-hero">
+        <div class="grid-con">
+
+            <div class="page-heading">
+                <h1>Get In Touch</h1>
+                <p>Whether you have a project, opportunity, or just want to connect, I'd love to hear from you.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CONTACT INFORMATION -->
+    <section id="contact-info">
+        <div class="grid-con">
+
+            <article class="contact-details">
+                <h2>Contact Information</h2>
+                <ul>
+                    <li>
+                        <strong>Email:</strong>
+                        <a href="mailto:keishaemylainep@example.com">keishaemylainep@example.com</a>
+                    </li>
+
+                    <li>
+                        <strong>GitHub:</strong>
+                        <a href="#">github.com/Keisha643</a>
+                    </li>
+
+                    <li>
+                        <strong>Location:</strong>
+                        London, Ontario
+                    </li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+
+    <!-- CONTACT FORM -->
+    <section id="contact-form-section">
+        <div class="grid-con">
+
+            <article>
+                <h2>Send a Message</h2>
+                <form action="#" method="post">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit">
+                        Send Message
+                    </button>
+                </form>
+            </article>
+        </div>
+    </section>
+
+
+    <!-- FAQ -->
+    <section id="contact-faq">
+        <div class="grid-con">
+            <h2>Frequently Asked Questions</h2>
+            <details>
+                <summary>Are you available for freelance work?</summary>
+
+                <p>I am open to discussing freelance and collaborative opportunities depending on project scope and timeline.</p>
+            </details>
+
+            <details>
+                <summary>What services do you offer?</summary>
+
+                <p>Web design, front-end development, branding, and interactive media projects.</p>
+            </details>
+        </div>
+    </section>
+</main>
+
     
+
+    <!-- FOOTER -->
+         <footer id="main-footer" class="grid-con center-grid-con">
+            <h2 class="visually-hidden">Portfolio Footer</h2>
+                <nav id="footer-nav" class="col-span-full m-col-start-6 m-col-end-9 l-col-start-5 l-col-end-8">
+                    <p>Logo</p>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="projects.html">Project</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                </nav>
+            <p class="col-span-full full">2026 Copyright @ Keisha Emylaine Esta</p>
+         </footer>
+
+
+    <script src="js/main.js"></script>
 </body>
 </html>
