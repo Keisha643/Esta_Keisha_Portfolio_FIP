@@ -1,0 +1,29 @@
+@use '../abstracts' as *;
+
+#main-footer {
+    padding: 3rem 0;
+
+    background-color: $bg;
+    color: $text;
+    text-align: center;
+
+    ul {
+        margin-top: 1rem;
+
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+
+        list-style: none;
+    }
+
+    a:hover {
+        color: $primary;
+    }
+
+    .full {
+        margin-top: 2rem;
+        font-size: 0.9rem;
+        opacity: .7;
+    }
+}
