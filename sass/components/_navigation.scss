@@ -1,0 +1,18 @@
+@use '../abstracts' as *;
+
+#main-nav {
+    ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+    }
+
+    a {
+        font-weight: 600;
+        transition: $transition;
+        &:hover {
+            color: $primary;
+        }
+    }
+}

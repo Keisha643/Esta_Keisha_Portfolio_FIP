@@ -1,0 +1,41 @@
+@use '../abstracts' as *;
+
+#hero {
+    @include section-spacing;
+
+    min-height: 90vh;
+
+    .grid-con {
+        align-items: center;
+    }
+
+    .hero-content {
+
+        h2 {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            margin-bottom: 1.5rem;
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: $text-muted;
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+    }
+
+    .hero-image {
+        @include flex-center;
+        width: 350px;
+        height: 350px;
+        margin: 0 auto;
+        border-radius: 50%;
+        background: linear-gradient(
+            135deg,
+            $primary,
+            $secondary
+        );
+        color: $text;
+        font-weight: 600;
+    }
+}

@@ -1,0 +1,28 @@
+@use '../abstracts' as *;
+
+#cta {
+    @include section-spacing;
+
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        $primary,
+        $secondary
+    );
+
+    color: $text;
+
+    p {
+        margin-bottom: 2rem;
+    }
+
+    .btn {
+        background: $text;
+        color: $primary;
+
+        &:hover {
+            background: $bg-light;
+        }
+    }
+}

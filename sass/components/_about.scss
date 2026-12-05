@@ -1,0 +1,13 @@
+@use '../abstracts' as *;
+
+#about-preview {
+  @include section-spacing;
+
+  background: $text;
+  text-align: center;
+
+  a {
+    color: $primary;
+    font-weight: 600;
+  }
+}

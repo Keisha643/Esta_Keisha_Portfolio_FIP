@@ -1,0 +1,42 @@
+@use '../abstracts' as *;
+
+body {
+    font-family: $body-font;
+    color: $bg;
+    background: $bg-light;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: $heading-font;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+.visually-hidden {
+    position: absolute;
+    left: -9999px;
+}
