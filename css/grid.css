@@ -16,7 +16,7 @@ html {
 /* ---Mini CSS reset--- */
 
 body, p, h1, h2, h3, h4, h5 {
-   margin: 0px; 
+   margin: 20px; 
    padding: 0px;
 }
 
@@ -55,7 +55,8 @@ body, p, h1, h2, h3, h4, h5 {
  }
 
  .center-grid-con {
-   margin: 0 auto;
+   margin: 0px auto;
+   padding: 20px auto;
 }
 
  .full-width-grid-con {
