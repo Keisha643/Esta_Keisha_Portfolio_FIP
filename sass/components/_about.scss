@@ -2,12 +2,27 @@
 
 #about-preview {
   @include section-spacing;
-
-  background: $text;
+  background: linear-gradient(
+            63deg,
+            $primary,
+            $secondary
+        );
   text-align: center;
 
   a {
     color: $primary;
     font-weight: 600;
   }
+}
+
+#about-preview::after {
+  content: "";
+  display: block;
+  width: 150px;
+  height: 2px;
+  background: linear-gradient(
+      50deg,
+      $text
+  );
+  margin: 4rem auto 0;
 }

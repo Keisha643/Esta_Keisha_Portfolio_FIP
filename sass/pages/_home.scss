@@ -1,1 +1,7 @@
 @use '../abstracts' as *;
+
+body {
+    background-color: $bg;
+    color: $text;
+    overflow: none;
+}
