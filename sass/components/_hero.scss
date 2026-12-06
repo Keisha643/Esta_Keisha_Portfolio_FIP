@@ -2,18 +2,17 @@
 
 #hero {
     @include section-spacing;
-
     min-height: 90vh;
-
     .grid-con {
         align-items: center;
     }
 
     .hero-content {
-
         h2 {
-            font-size: clamp(2.5rem, 5vw, 4.5rem);
-            margin-bottom: 1.5rem;
+            display: block;
+            font-size: clamp(3rem, 8vw, 6rem);
+            font-weight: 700;
+            padding: 8px;
         }
 
         p {
@@ -31,11 +30,45 @@
         margin: 0 auto;
         border-radius: 50%;
         background: linear-gradient(
-            135deg,
+            36deg,
             $primary,
             $secondary
         );
         color: $text;
         font-weight: 600;
     }
+
+    .hero-content h2 span {
+        display: flexbox;
+        font-size: 30px;
+        justify-content: center;
+        color: $primary;
+    }
+
+    .hero-blob {
+        position: absolute;
+        width: 500px;
+        height: 500px;
+        background: radial-gradient(
+            circle,
+            rgba(124,58,237,.25),
+            transparent 70%
+        );
+        filter: blur(80px);
+        z-index: -1;
+    }
 }
+
+// .feature-blob {
+//     position: absolute;
+//         width: 500px;
+//         height: 500px;
+//         background: radial-gradient(
+//             circle,
+//             rgba(124,58,237,.25),
+//             transparent 70%
+//         );
+//         filter: blur(80px);
+//         z-index: -1;
+// }
+

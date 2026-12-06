@@ -1,11 +1,12 @@
 @use '../abstracts' as *;
 
 header {
-    background-color: $text;
+    background-color: $bg;
+    color: $text;
     position: sticky;
     top: 0;
     z-index: 100;
-    box-shadow: 0 2px 10px rgba(0,0,0,.05);
-    padding: 1rem 0;
+    box-shadow: 0 5px 10px rgba(0,0,0,.05);
+    padding: 40px;
 }
 

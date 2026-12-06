@@ -2,27 +2,67 @@
 
 #cta {
     @include section-spacing;
-
     text-align: center;
-
     background: linear-gradient(
         135deg,
         $primary,
         $secondary
     );
-
     color: $text;
 
     p {
         margin-bottom: 2rem;
     }
+}
 
-    .btn {
-        background: $text;
-        color: $primary;
-
-        &:hover {
-            background: $bg-light;
-        }
+.home-btn {
+    color: $text;
+    &:hover {
+        background: $bg;
+        color: $secondary;
+        border: 2px solid $bg-light;
     }
+    padding: 10px;
+    margin: 20px;
+    border: 2px solid $secondary;
+    border-radius: 30px;
+}
+
+.learn-btn {
+    color: $text;
+    &:hover {
+        background: $bg-light;
+        color: $text-muted;
+        border: 2px solid $bg;
+    }
+    padding: 10px;
+    margin: 20px;
+    border: 2px solid $primary;
+    border-radius: 30px;
+}
+
+.project-btn {
+    color: $text;
+    &:hover {
+        background: $bg-light;
+        color: $text-muted;
+        border: 2px solid $bg;
+    }
+    padding: 10px;
+    margin: 20px;
+    border: 2px solid $secondary;
+    border-radius: 30px;
+}
+
+.contact-btn {
+    color: $text;
+    &:hover {
+        background: $bg-light;
+        color: $text-muted;
+        border: 2px solid $bg;
+    }
+    padding: 10px;
+    margin: 20px;
+    border: 2px solid $primary;
+    border-radius: 30px;
 }
