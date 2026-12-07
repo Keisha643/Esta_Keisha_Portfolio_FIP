@@ -5,6 +5,48 @@
     // GSAP
     gsap.registerPlugin(ScrollTrigger);
 
+    gsap.from(".about-title", {
+        opacity: 0,
+        y: 80,
+        duration: 1
+});
+
+    gsap.from(".profile-image", {
+        scrollTrigger: {
+            trigger: "#about-intro"
+        },
+        x: -100,
+        opacity: 0,
+        duration: 1
+});
+
+    gsap.from(".bio-content", {
+        scrollTrigger: {
+            trigger: "#about-intro"
+        },
+        x: 100,
+        opacity: 0,
+        duration: 1
+});
+
+    gsap.from("#journey article", {
+        scrollTrigger: {
+            trigger: "#journey"
+        },
+        opacity: 0,
+        y: 100
+});
+
+    gsap.from(".resume-card", {
+        scrollTrigger: {
+            trigger: "#resume",
+            start: "top 80%"
+        },
+        opacity: 0,
+        scale: 0.9,
+        duration: 1
+});
+
 
     // Variables
     const heroHeading = document.querySelector(".hero-content h2");
