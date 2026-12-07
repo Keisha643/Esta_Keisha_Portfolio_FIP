@@ -100,6 +100,14 @@ header {
   margin: 4rem auto 0;
 }
 
+.about-blob {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(124, 58, 237, 0.25), transparent 70%);
+  filter: blur(80px);
+}
+
 #hero {
   padding: 6rem 0;
   min-height: 90vh;
@@ -242,6 +250,7 @@ header {
   margin: 20px;
   border: 2px solid #38bdf8;
   border-radius: 30px;
+  transition: 0.4s ease-in-out;
 }
 
 .learn-btn {
@@ -257,6 +266,7 @@ header {
   margin: 20px;
   border: 2px solid #7c3aed;
   border-radius: 30px;
+  transition: 0.4s ease-in-out;
 }
 
 .project-btn {
@@ -272,6 +282,7 @@ header {
   margin: 20px;
   border: 2px solid #38bdf8;
   border-radius: 30px;
+  transition: 0.4s ease-in-out;
 }
 
 .contact-btn {
@@ -287,6 +298,23 @@ header {
   margin: 20px;
   border: 2px solid #7c3aed;
   border-radius: 30px;
+  transition: 0.4s ease-in-out;
+}
+
+.resume-btn {
+  color: #f8fafc;
+}
+.resume-btn:hover {
+  background: #1e293b;
+  color: #94a3b8;
+  border: 2px solid #0f172a;
+}
+.resume-btn {
+  padding: 10px;
+  margin: 20px;
+  border: 2px solid #7c3aed;
+  border-radius: 30px;
+  transition: 0.4s ease-in-out;
 }
 
 #main-footer {
@@ -338,4 +366,180 @@ body {
   background-color: #0f172a;
   color: #f8fafc;
   overflow: none;
+}
+
+#about-hero {
+  position: relative;
+  padding: 8rem 0 6rem;
+  text-align: center;
+  overflow: hidden;
+}
+
+.about-title h1 {
+  font-size: clamp(3rem, 8vw, 5rem);
+  margin-bottom: 1rem;
+  background: linear-gradient(70deg, #7c3aed, #38bdf8);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+.about-title p {
+  color: #94a3b8;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.about-blob {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(124, 58, 237, 0.25), transparent 70%);
+  filter: blur(80px);
+  top: -150px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: -1;
+}
+
+#about-intro {
+  padding: 6rem 0;
+}
+
+.profile-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.profile-image img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 15px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 30px rgba(124, 58, 237, 0.15);
+}
+
+.bio-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.bio-content h2 {
+  margin-bottom: 1rem;
+  color: #f8fafc;
+}
+.bio-content p {
+  color: #94a3b8;
+  margin-bottom: 1rem;
+  line-height: 1.8;
+}
+
+#quick-facts {
+  padding: 4rem 0;
+}
+
+#education {
+  padding: 6rem 0;
+}
+
+.education article {
+  background: #1e293b;
+  border-left: 4px solid #7c3aed;
+  padding: 2rem;
+  border-radius: 16px;
+}
+
+#skills {
+  padding: 6rem 0;
+}
+
+.skill-category {
+  background: #0f172a;
+  margin: 30px;
+  border-left: 4px solid #38bdf8;
+  border-radius: 20px;
+  padding: 2rem;
+  transition: 0.5s ease-in-out;
+  backdrop-filter: blur(10px);
+}
+.skill-category h3 {
+  color: #7c3aed;
+  margin-bottom: 1rem;
+}
+.skill-category ul {
+  list-style: none;
+  padding: 0;
+}
+.skill-category li {
+  color: #94a3b8;
+  margin-bottom: 0.75rem;
+}
+.skill-category:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 30px rgba(124, 58, 237, 0.15);
+}
+
+.skill-category:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px #1e293b;
+}
+
+#journey {
+  padding: 6rem 0;
+}
+#journey h2 {
+  padding-bottom: 40px;
+}
+
+.timeline-card {
+  background: #0f172a;
+  border-left: 4px solid #38bdf8;
+  border-radius: 20px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  transition: 0.5s ease-in-out;
+}
+.timeline-card h3 {
+  color: #38bdf8;
+  margin-bottom: 0.75rem;
+}
+.timeline-card p {
+  color: #94a3b8;
+  line-height: 1.7;
+}
+.timeline-card:hover {
+  transform: translateX(10px);
+}
+
+#interests {
+  padding: 6rem 0;
+}
+
+.interest-card {
+  background: #1e293b;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1.5rem;
+  margin-bottom: 20px;
+  text-align: center;
+  transition: 0.5s ease-in-out;
+  color: #f8fafc;
+  backdrop-filter: blur(10px);
+}
+.interest-card:hover {
+  transform: scale(1.05);
+  background: #0f172a;
+  color: #94a3b8;
+  border-color: #7c3aed;
+  box-shadow: 0 0 20px rgba(124, 58, 237, 0.15);
+}
+
+#resume {
+  padding: 6rem 0 8rem;
+}
+
+.resume-link article {
+  background: linear-gradient(135deg, #7c3aed, #38bdf8);
+  padding: 3rem;
+  text-align: center;
 }/*# sourceMappingURL=main.css.map */

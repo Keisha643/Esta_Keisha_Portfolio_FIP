@@ -26,3 +26,16 @@
   );
   margin: 4rem auto 0;
 }
+
+.about-blob {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background:
+    radial-gradient(
+        circle,
+        rgba(124,58,237,.25),
+        transparent 70%
+      );
+  filter: blur(80px);
+}

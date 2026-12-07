@@ -16,9 +16,9 @@
         <div class="navigation">
     <!-- NAVIGATION -->
      <a href="index.html">
-        <img src="images/KE-Logo.svg" alt="Keisha Emylaine Esta logo" class="ke-logo">
-     </a>
-            <nav id="main-nav">
+            <img src="images/KE-Logo.svg" alt="Keisha Emylaine Esta logo" class="ke-logo">
+        </a>
+            <nav id="main-nav" class="col-span-2 m-col-start-8 m-col-end-13">
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About</a></li>
@@ -39,6 +39,7 @@
                 <h1>About Me</h1>
                 <p>Learn more about my journey, skills, and passion for interactive media design.</p>
             </div>
+            <div class="about-blob"></div>
         </div>
     </section>
 
@@ -47,10 +48,10 @@
     <section id="about-intro" class="center-grid-con">
         <div class="intro">
 
-            <div class="profile-image">
+            <div class="profile-image col-span-full m-col-span-5 l-col-span-5">
                 <img src="#">
             </div>
-            <article class="bio-content">
+            <article class="bio-content col-span-full m-col-span-7 l-col-span-7">
                 <h2>Hello, I'm Keisha.</h2>
                 <p>I am an Interactive Media Design student with a passion for creating thoughtful digital experiences through design, development, and storytelling.</p>
 
@@ -112,25 +113,51 @@
 
 
     <!-- EXPERIENCE/JOURNEY -->
-    <section id="journey" class="center-grid-con">
-        <div class="jour-sect">
+    <section id="journey">
+        <div class="grid-con">
 
-            <article>
+            <div class="col-span-full">
                 <h2>My Journey</h2>
-                <p>My interest first began in design, specifically, when I did a co-op for Graphic Design in my senior year of high school. I applied to do a semester in the Boys & Girls Club in London (BGC). From there, it sparked my interest in designing. From then on, I started my journey of building, creating, and coding visual, engaging experiences.</p>
+            </div>
+
+            <article class="timeline-card col-span-full">
+                <h3>Timeline (2024-2027)</h3>
+                <p>My design journey began during a Graphic Design co-op placement in my senior year of high school.</p>
+            </article>
+
+            <article class="timeline-card col-span-full">
+                <h3>Boys & Girls Club Placement</h3>
+                <p>Working at the BGC gave me my first opportunity to create visual communication pieces while developing creative problem-solving skills.</p>
+            </article>
+
+            <article class="timeline-card col-span-full">
+                <h3>Interactive Media Design</h3>
+                <p>Today, I continue building my skills in web development, branding, motion design, and user experience design through the IMD programme.</p>
             </article>
         </div>
     </section>
 
 
-    <!-- PERSONAL INTERESTS -->
+    <!-- OTHER INTERESTS -->
     <section id="interests" class="center-grid-con">
         <div class="interests-sect">
 
             <article>
                 <h2>Beyond Design</h2>
-                <p>Outside of my studies, I enjoy exploring design trends, digital illustration, and creative media that inspire new ideas for my projects.</p>
+                <p>Outside of my studies, I enjoy exploring design trends, digital & traditional illustration, and creative media that inspire new ideas for my projects.</p>
             </article>
+
+            <div class="interest-card">
+                Digital and Traditional Illustration
+            </div>
+
+            <div class="interest-card">
+                Motion Design
+            </div>
+
+            <div class="interest-card">
+                Creative Media
+            </div>
         </div>
     </section>
 
@@ -143,7 +170,7 @@
                 <h2>Resume</h2>
                 <p>Interested in learning more about my qualifications and experience?</p>
 
-                <a href="#" download>Check My Resume</a>
+                <a href="#" download class="resume-btn">Check My Resume</a>
             </article>
         </div>
     </section>
@@ -167,7 +194,8 @@
             <p class="col-span-full full">2026 Copyright @ Keisha Emylaine Esta</p>
          </footer>
 
-
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>
