@@ -16,18 +16,4 @@
     .grid-con {
         gap: 2rem;
     }
-
-    .project-card {
-        transition: .4s ease;
-        padding: 30px;
-        &:hover {
-            transform: translateY(-12px);
-        }
-    }
-
-    .project-card:hover {
-        box-shadow:
-        0 0 20px rgba(124,58,237,.3),
-        0 0 40px rgba(124,58,237,.15);
-    }
 }
