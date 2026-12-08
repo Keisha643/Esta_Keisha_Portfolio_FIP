@@ -49,6 +49,14 @@
     padding: 6rem 0;
 }
 
+.profile-image img {
+    position: relative;
+    height: 400px;
+    width: 400px;
+    top: -50px;
+    left: 35%;
+}
+
 .bio-content {
     display: flex;
     flex-direction: column;
