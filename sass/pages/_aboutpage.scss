@@ -49,24 +49,6 @@
     padding: 6rem 0;
 }
 
-#about-intro img {
-    height: 350px;
-    width: 220px;
-}
-
-.profile-image {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    img {
-        width: 100%;
-        max-width: 450px;
-        border-radius: 15px;
-        border: 2px solid rgba(255,255,255,.1);
-        box-shadow: 0 0 30px rgba(124,58,237,.15);
-    }
-}
-
 .bio-content {
     display: flex;
     flex-direction: column;
