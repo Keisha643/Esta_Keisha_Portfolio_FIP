@@ -1,6 +1,7 @@
 (() => {
     // console.log();
 
+
     // GSAP
 
     gsap.registerPlugin(ScrollTrigger);
@@ -8,9 +9,8 @@
 
     // VARIABLES
 
-    // Shared
-
     const navigation = document.querySelector(".navigation");
+
     const homeButtons = document.querySelectorAll(
         ".home-btn, .learn-btn, .project-btn, .contact-btn"
     );
@@ -18,22 +18,18 @@
     // Home Page
 
     const heroHeading = document.querySelector(".hero-content h2");
+
     const heroParagraph = document.querySelector(".hero-content p");
+
     const heroButton = document.querySelector(".home-btn");
+
     const heroImage = document.querySelector(".hero-image");
+
     const heroBlob = document.querySelector(".hero-blob");
 
     const featuredProjectCards = document.querySelectorAll(
         "#featured-projects .project-card"
     );
-
-    // const homeSkillCards = document.querySelectorAll(
-    //     "#skills .skill-card"
-    // );
-
-    // const homeToolCards = document.querySelectorAll(
-    //     "#tools .skill-card"
-    // );
 
     // Contact Page
 
@@ -119,6 +115,32 @@
 
     }
 
+    function parallaxHero() {
+
+        if (!heroImage) return;
+
+        window.addEventListener("mousemove", (e) => {
+
+            const xMove =
+                (e.clientX - window.innerWidth / 2) * 0.01;
+
+            const yMove =
+                (e.clientY - window.innerHeight / 2) * 0.01;
+
+            gsap.to(heroImage, {
+
+                x: xMove,
+
+                y: yMove,
+
+                duration: 1
+
+            });
+
+        });
+
+    }
+
     function revealAbout() {
 
         const section = document.querySelector("#about-preview");
@@ -149,6 +171,7 @@
             },
 
             y: 100,
+
             opacity: 0,
 
             duration: 0.8,
@@ -156,52 +179,6 @@
             stagger: 0.2,
 
             ease: "power3.out"
-        });
-
-    }
-
-    function revealSkills() {
-
-        if (!homeSkillCards.length) return;
-
-        gsap.from(homeSkillCards, {
-            scrollTrigger: {
-                trigger: "#skills",
-                start: "top 80%"
-            },
-
-            opacity: 0,
-
-            y: 50,
-
-            stagger: 0.1,
-
-            duration: 0.7,
-
-            ease: "power2.out"
-        });
-
-    }
-
-    function revealTools() {
-
-        if (!homeToolCards.length) return;
-
-        gsap.from(homeToolCards, {
-            scrollTrigger: {
-                trigger: "#tools",
-                start: "top 80%"
-            },
-
-            opacity: 0,
-
-            y: 50,
-
-            stagger: 0.1,
-
-            duration: 0.7,
-
-            ease: "power2.out"
         });
 
     }
@@ -244,6 +221,7 @@
     function revealAboutIntro() {
 
         const profileImage = document.querySelector(".profile-image");
+
         const bioContent = document.querySelector(".bio-content");
 
         if (profileImage) {
@@ -276,25 +254,6 @@
 
     }
 
-    function revealJourney() {
-
-        const journeyArticles =
-            document.querySelectorAll("#journey article");
-
-        if (!journeyArticles.length) return;
-
-        gsap.from(journeyArticles, {
-            scrollTrigger: {
-                trigger: "#journey"
-            },
-
-            opacity: 0,
-            y: 100,
-
-            stagger: 0.15
-        });
-
-    }
 
     function revealResume() {
 
@@ -365,29 +324,29 @@
 
     }
 
-    function revealProcessCards() {
+    function revealProjectsCTA() {
 
-        const processCards =
-            document.querySelectorAll("#process article");
+        const projectsCTA =
+            document.querySelector("#projects-cta article");
 
-        if (!processCards.length) return;
+        if (!projectsCTA) return;
 
-        gsap.from(processCards, {
+        gsap.from(projectsCTA, {
 
             scrollTrigger: {
 
-                trigger: "#process",
+                trigger: "#projects-cta",
 
                 start: "top 80%"
             },
 
             opacity: 0,
 
-            scale: 0.8,
+            scale: 0.9,
 
-            stagger: 0.15,
+            duration: 1,
 
-            duration: 0.8
+            ease: "power3.out"
         });
 
     }
@@ -515,7 +474,7 @@
     function logoAnimation() {
 
         const logo =
-            document.querySelector(".ke-logo");
+            document.querySelector(".ke-logo-footer");
 
         if (!logo) return;
 
@@ -549,27 +508,41 @@
 
     }
 
-    function parallaxHero() {
+    function navigationScrollEffect() {
 
-        if (!heroImage) return;
+        if (!navigation) return;
 
-        window.addEventListener("mousemove", (e) => {
+        ScrollTrigger.create({
 
-            const xMove =
-                (e.clientX - window.innerWidth / 2) * 0.01;
+            start: "top -80",
 
-            const yMove =
-                (e.clientY - window.innerHeight / 2) * 0.01;
+            onEnter: () => {
 
-            gsap.to(heroImage, {
+                gsap.to(navigation, {
 
-                x: xMove,
+                    backgroundColor: "rgba(15,23,42,.95)",
 
-                y: yMove,
+                    backdropFilter: "blur(10px)",
 
-                duration: 1
+                    duration: 0.3
 
-            });
+                });
+
+            },
+
+            onLeaveBack: () => {
+
+                gsap.to(navigation, {
+
+                    backgroundColor: "transparent",
+
+                    backdropFilter: "blur(0px)",
+
+                    duration: 0.3
+
+                });
+
+            }
 
         });
 
@@ -601,23 +574,17 @@
 
     }
 
-    // =====================================
-    // INITIALIZE
-    // =====================================
-
     pageLoadAnimation();
 
     floatingBlob();
 
     floatingPortrait();
 
+    parallaxHero();
+
     revealAbout();
 
     revealProjects();
-
-    revealSkills();
-
-    revealTools();
 
     revealCTA();
 
@@ -625,15 +592,13 @@
 
     revealAboutIntro();
 
-    revealJourney();
-
     revealResume();
 
     revealProjectsHero();
 
     revealProjectGallery();
 
-    revealProcessCards();
+    revealProjectsCTA();
 
     revealContactHero();
 
@@ -649,6 +614,6 @@
 
     logoAnimation();
 
-    parallaxHero();
+    navigationScrollEffect();
 
 })();
