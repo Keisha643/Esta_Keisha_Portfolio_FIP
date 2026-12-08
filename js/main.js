@@ -1,7 +1,6 @@
 (() => {
     // console.log();
 
-
     // GSAP
     gsap.registerPlugin(ScrollTrigger);
 
@@ -47,6 +46,9 @@
         duration: 1
 });
 
+    
+    
+
 
     // Variables
     const heroHeading = document.querySelector(".hero-content h2");
@@ -61,6 +63,7 @@
     const homeButtons = document.querySelectorAll(
         ".home-btn, .learn-btn, .project-btn, .contact-btn"
 );
+    
 
 
     // Function
